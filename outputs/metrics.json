@@ -1,0 +1,7 @@
+{
+  "customers": 2400,
+  "churned": 479,
+  "churn_pct": 19.96,
+  "test_roc_auc": 0.667,
+  "test_size": 600
+}
